@@ -1,3 +1,3 @@
-<h1 style="text-align:center"><strong>Contact Us<strong></h1>
+<center><h1>**Contact Us**</h1><center>
 <h3 style="text-align:center"> <a href="https://sites.duke.edu/britelab/">Lab Website</a></h3>
 `<!DOCTYPE html>`
