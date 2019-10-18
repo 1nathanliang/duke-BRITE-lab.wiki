@@ -8,5 +8,4 @@
 <a href="https://twitter.com/bmartinhard">
 <img src="https://assets-global.website-files.com/55e67eeba2e73cb76514f165/5b45dcf979eda4c0ad71abe7_Twitter.png" img border="0" alt="Bridgette Martin Hard Twitter" width="50" height="50" ></a></p>
 <br>
-<br>
-<h6 align="right"> Copyright © 2019 The Behavioral Research Informing Teaching Excellence Lab<h6>
+<h6 align="center"> Copyright © 2019 The Behavioral Research Informing Teaching Excellence Lab<h6>
